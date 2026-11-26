@@ -19,11 +19,39 @@ init_db()
 st.markdown("""
 <style>
     .block-container {max-width: 1120px; padding-top: 2rem; padding-bottom: 3rem;}
-    .stApp {background: #fafafa;}
-    [data-testid="stSidebar"] {background: #f2f4f7;}
-    .hero {padding: 1.25rem 1.5rem; border: 1px solid #e6e8ec; border-radius: 16px; background: white;}
-    .muted {color: #667085; font-size: .92rem;}
-    div[data-testid="stMetric"] {background: white; border: 1px solid #eaecf0; padding: 12px; border-radius: 12px;}
+    .stApp {background-color: #fafafa; color: #111827;}
+    [data-testid="stSidebar"] {background-color: #f2f4f7;}
+    .hero {
+        padding: 1.25rem 1.5rem;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        background-color: #ffffff;
+        margin-bottom: 1rem;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+    .hero h3 {
+        color: #111827 !important;
+        margin-top: 0;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+    }
+    .hero p.muted {
+        color: #4b5563 !important;
+        font-size: .92rem;
+        margin-bottom: 0;
+    }
+    div[data-testid="stMetric"] {
+        background-color: #ffffff;
+        border: 1px solid #eaecf0;
+        padding: 12px;
+        border-radius: 12px;
+    }
+    div[data-testid="stMetric"] label {
+        color: #4b5563 !important;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+        color: #111827 !important;
+    }
 </style>
 """, unsafe_allow_html=True)
 
